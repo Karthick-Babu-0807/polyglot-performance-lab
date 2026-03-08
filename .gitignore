@@ -1,0 +1,22 @@
+# --- System & IDE (Local) ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Rust (The most important one) ---
+# When you run 'cargo run' in dev.sh, it creates a 'target' folder 
+# on your laptop because of the -v (volume) sync. This folder is HUGE.
+**/target/
+**/*.rs.bk
+
+# --- Go ---
+# Ignore the binaries created by the builders
+**/go-bin
+# If you run 'go run' locally or in dev.sh
+*.out
+*.exe
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
